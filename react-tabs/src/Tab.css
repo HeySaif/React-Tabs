@@ -1,0 +1,71 @@
+/* src/Tabs.css */
+
+.tabs-wrapper {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Container for Buttons */
+.tabs-heading {
+  display: flex;
+  background-color: #f1f3f5;
+  border-bottom: 2px solid #e9ecef;
+}
+
+/* Individual Tab Button Styles */
+.tab-btn {
+  flex: 1; /* Makes all tab headers share equal horizontal width */
+  padding: 16px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #6c757d;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.tab-btn:hover {
+  color: #5c4013;
+  background-color: rgba(92, 64, 19, 0.04);
+}
+
+/* Active Highlight State matching previous Earthy designs */
+.tab-btn.active {
+  color: #ffffff;
+  background-color: #5c4013;
+}
+
+/* The Content Box below */
+.tabs-content {
+  padding: 32px 24px;
+  text-align: center;
+  background-color: #ffffff;
+  min-height: 120px;
+}
+
+.tab-pane {
+  color: #dc3545; /* Crimson matching your original screenshot text */
+  font-size: 1.1rem;
+  font-weight: 500;
+  animation: tabFadeIn 0.35s ease-out forwards;
+}
+
+/* Soft transition animation when tabs swap */
+@keyframes tabFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
